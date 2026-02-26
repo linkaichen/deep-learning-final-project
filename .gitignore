@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Large model files (exceed GitHub 100MB limit)
+convlstm_ucf_crime_ratnet.pth
+output_interaction.mp4
+D1282824林凱宸.zip
+
+# Smaller model files (optional - uncomment to exclude)
+# convlstm_classifier.pth
+# convlstm_classifier_balanced.pth
+# convlstm_classifier_finetuned.pth
+# yolo11m.pt
+
+# IDE
+.gemini/
